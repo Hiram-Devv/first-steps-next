@@ -1,0 +1,13 @@
+@reference "../../app/globals.css";
+
+.link {
+  @apply mr-2 transition-all;
+}
+
+.link:hover {
+  @apply underline text-blue-400;
+}
+
+.active-link {
+  @apply text-blue-500;
+}
